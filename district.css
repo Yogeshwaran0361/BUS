@@ -1,0 +1,68 @@
+.district-directory { padding: 90px 0; background: #f6f0e5; }
+.district-directory { display: none; }
+.district-directory-head { max-width: 720px; margin-bottom: 30px; }
+.district-directory-head h2 { margin: 8px 0 14px; }
+.district-disclaimer { padding: 16px 18px; border-left: 4px solid #f6c977; background: #fff9ed; color: #173b30; font-weight: 700; }
+.district-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.district-card { min-height: 112px; display: flex; flex-direction: column; justify-content: space-between; padding: 17px; border: 1px solid #d9d0c2; background: #fffdf8; }
+.district-card span { color: #6d766c; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.district-card strong { color: #173b30; font-size: 1rem; line-height: 1.2; }
+.district-card small { color: #9b7440; text-transform: capitalize; }
+.district-grid { display: none; }
+.tamil-map-section { padding: 4rem 0 7rem; background: linear-gradient(180deg, #f6f0e5, #e8eee6); }
+.tamil-map-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+.tamil-map-heading h2 { margin: .4rem 0 .7rem; color: #173b30; font-size: clamp(2.4rem, 5vw, 4.8rem); line-height: .95; letter-spacing: -.06em; }
+.tamil-map-heading h2 em { color: #aa6e36; font-style: normal; }
+.tamil-map-heading p:not(.eyebrow) { max-width: 38rem; color: #617269; }
+.tamil-map-legend { display: flex; flex-wrap: wrap; gap: .8rem 1rem; flex: none; font-size: .78rem; font-weight: 800; color: #4f6558; }
+.tamil-map-legend span { display: inline-flex; gap: .35rem; align-items: center; }
+.map-dot { width: .65rem; height: .65rem; border-radius: 50%; background: #d98250; }
+.map-dot.hills, .tamil-map-pin.hills .map-pin-dot { background: #557d5b; }
+.map-dot.coast, .tamil-map-pin.coast .map-pin-dot { background: #3486a5; }
+.map-dot.temples, .tamil-map-pin.temples .map-pin-dot { background: #b66537; }
+.map-dot.nature, .tamil-map-pin.nature .map-pin-dot { background: #a48136; }
+.tamil-map-layout { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(18rem, .8fr); gap: 1.2rem; align-items: stretch; }
+.tamil-map-stage { position: relative; aspect-ratio: 2972 / 4110; min-height: 0; max-width: 54rem; overflow: hidden; border: 1px solid #8bb5bd; border-radius: 1rem; background: repeating-linear-gradient(0deg, #e9fbff 0 1px, transparent 1px 42px), repeating-linear-gradient(90deg, #e9fbff 0 1px, transparent 1px 42px), #d8f2f6; box-shadow: 0 1.8rem 4rem #173b3030; }
+.tamil-map-stage::before { content: "TAMIL NADU  ·  DISTRICT ATLAS"; position: absolute; top: 1rem; left: 1.2rem; z-index: 1; color: #173b3099; font-size: .68rem; font-weight: 900; letter-spacing: .2em; }
+.tamil-map-stage::after { content: "Bay of Bengal"; position: absolute; right: 1.2rem; bottom: 1.2rem; color: #216079aa; font-family: Georgia, serif; font-style: italic; transform: rotate(-12deg); }
+.tamil-map-stage svg { position: absolute; inset: 2% 13% 2% 13%; width: 74%; height: 96%; overflow: visible; opacity: 0; pointer-events: none; }
+.tamil-map-reference { position: absolute; z-index: 0; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center; filter: saturate(1.05) brightness(1.04) contrast(1.04); }
+.tamil-map-land { fill: #fff6ce; stroke: #fff; stroke-width: 6; filter: drop-shadow(0 .5rem .7rem #173b3028); }
+.tamil-map-pin { position: absolute; left: var(--x); top: var(--y); z-index: 2; display: block; width: 1.8rem; height: 1.8rem; padding: 0; border: 2px solid transparent; border-radius: 50%; background: transparent; cursor: pointer; transform: translate(-50%, -50%); }
+.tamil-map-pin:hover, .tamil-map-pin:focus-visible, .tamil-map-pin.is-selected { z-index: 4; outline: none; border-color: #fff; background: radial-gradient(circle, #173b30c9 0 18%, #f4c66f99 30%, transparent 68%); box-shadow: 0 0 0 .35rem #173b3040, 0 .25rem 1rem #173b3070; transform: translate(-50%, -50%) scale(1.28); }
+.map-pin-dot { display: block; width: .7rem; height: .7rem; margin: .45rem; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 .45rem #173b3070; transition: transform .25s ease, box-shadow .25s ease; }
+.tamil-map-pin:hover .map-pin-dot, .tamil-map-pin:focus-visible .map-pin-dot, .tamil-map-pin.is-selected .map-pin-dot { transform: scale(1.35); box-shadow: 0 0 .8rem #f4c66f; }
+.map-pin-label { display: none; }
+.tamil-map-info { display: flex; flex-direction: column; justify-content: center; min-height: 22rem; padding: clamp(1.4rem, 3vw, 2.6rem); border: 1px solid #d2c7b5; border-radius: 1.3rem; background: #fffdf7; box-shadow: 0 1.2rem 3rem #173b3012; }
+.tamil-map-info h3 { margin: .5rem 0 .3rem; color: #173b30; font-size: clamp(2rem, 3vw, 3rem); letter-spacing: -.06em; }
+.tamil-map-info-place { margin: 0; color: #b66537; font-weight: 800; }
+.tamil-map-info-copy { margin: 1.1rem 0 1.5rem; color: #617269; line-height: 1.65; }
+.tamil-map-info-action { align-self: start; }
+.grand-route-section { padding: clamp(4rem, 8vw, 7rem) 0; overflow: hidden; color: #fff8ec; background: #15392e; }
+.grand-route-head { display: flex; align-items: end; justify-content: space-between; gap: 2rem; }
+.grand-route-head h2 { margin: .45rem 0 .8rem; font-size: clamp(2.6rem, 5vw, 5rem); line-height: .92; letter-spacing: -.07em; }
+.grand-route-head h2 em { color: #f4c66f; font-style: normal; }
+.grand-route-head p:not(.eyebrow) { max-width: 40rem; color: #d5e3d9; }
+.grand-route-badge { display: inline-flex; align-items: center; gap: .5rem; flex: none; padding: .6rem .8rem; border: 1px solid #f4c66f55; border-radius: 999px; color: #f4c66f; font-size: .75rem; font-weight: 800; text-transform: uppercase; letter-spacing: .1em; }
+.grand-route-live { width: .55rem; height: .55rem; border-radius: 50%; background: #75d08f; box-shadow: 0 0 0 .25rem #75d08f33; animation: route-live 1.7s ease-in-out infinite; }
+.grand-route-track { position: relative; height: 9rem; margin: 3rem 0 1.8rem; }
+.grand-route-road { position: absolute; top: 4.4rem; left: 1rem; right: 1rem; height: .8rem; border: 2px dashed #f4c66f88; border-radius: 99px; background: #0b281f; }
+.grand-route-progress { position: absolute; top: 4.4rem; left: 1rem; width: calc(100% - 2rem); height: .8rem; border-radius: 99px; background: linear-gradient(90deg, #f4c66f, #e3854b); transform-origin: left; animation: route-progress 24s linear infinite; }
+.grand-route-bus { position: absolute; z-index: 2; top: 2.05rem; left: 0; width: clamp(4rem, 8vw, 6.2rem); height: 3.6rem; object-fit: contain; filter: drop-shadow(0 .5rem .6rem #0008); animation: route-drive 24s linear infinite; }
+.grand-route-start, .grand-route-end { position: absolute; top: 6.1rem; color: #f4c66f; font-size: .78rem; font-weight: 850; text-transform: uppercase; letter-spacing: .08em; }
+.grand-route-start { left: 0; } .grand-route-end { right: 0; }
+.grand-route-stops { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .6rem; }
+.grand-route-stop { min-width: 0; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto; align-items: center; gap: .15rem .4rem; padding: .6rem .65rem; border: 1px solid #fff8ec22; border-radius: .5rem; background: #ffffff09; color: #eff7ef; text-align: left; font: inherit; cursor: pointer; transition: .25s ease; }
+.grand-route-stop:hover, .grand-route-stop:focus-visible, .grand-route-stop.is-current { border-color: #f4c66f; background: #f4c66f18; transform: translateY(-.2rem); outline: none; }
+.grand-route-stop-dot { grid-row: 1 / 3; width: .55rem; height: .55rem; border-radius: 50%; background: #e3854b; }
+.grand-route-stop.hills .grand-route-stop-dot { background: #75b77d; } .grand-route-stop.coast .grand-route-stop-dot { background: #5db5d3; } .grand-route-stop.temples .grand-route-stop-dot { background: #f4a15d; } .grand-route-stop.nature .grand-route-stop-dot { background: #d3c162; }
+.grand-route-stop span:not(.grand-route-stop-dot) { overflow: hidden; font-size: .73rem; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; }
+.grand-route-stop small { grid-column: 2; overflow: hidden; color: #b8cfc2; font-size: .62rem; text-overflow: ellipsis; white-space: nowrap; }
+@keyframes route-drive { 0% { left: 0; transform: translateX(0) scaleX(1); } 48% { transform: translateX(-50%) scaleX(1); } 50% { left: calc(100% - clamp(4rem, 8vw, 6.2rem)); transform: translateX(-100%) scaleX(1); } 98% { transform: translateX(-100%) scaleX(1); } 100% { left: 0; transform: translateX(0) scaleX(1); } }
+@keyframes route-progress { 0%, 2% { transform: scaleX(0); } 50%, 98% { transform: scaleX(1); } 100% { transform: scaleX(0); } }
+@keyframes route-live { 50% { opacity: .45; transform: scale(.75); } }
+@keyframes map-pulse { 0%, 100% { box-shadow: 0 0 0 .18rem #173b3030, 0 .25rem .7rem #173b3050; } 50% { box-shadow: 0 0 0 .42rem #173b3012, 0 .25rem .9rem #173b3050; } }
+@media (max-width: 800px) { .district-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 850px) { .tamil-map-heading { display: block; } .tamil-map-legend { margin-top: 1rem; } .tamil-map-layout { grid-template-columns: 1fr; } .tamil-map-stage { min-height: 42rem; } }
+@media (max-width: 850px) { .grand-route-head { display: block; } .grand-route-badge { margin-top: 1rem; } .grand-route-stops { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .district-grid { grid-template-columns: 1fr; } .tamil-map-section { padding-top: 3rem; } .tamil-map-stage { min-height: 34rem; } .tamil-map-stage svg { inset: 5% 8% 5% 8%; width: 84%; height: 90%; } .tamil-map-pin { font-size: .48rem; } .grand-route-track { margin-top: 2rem; } .grand-route-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grand-route-stop { padding: .5rem; } }

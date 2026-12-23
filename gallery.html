@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#13281f">
+  <meta name="description" content="Browse photographs and short films showing sample vehicles, group travel, holiday experiences and heavy equipment.">
+  <title>Photo and Film Gallery | Varman Creations Tours &amp; Travels</title>
+  <link rel="icon" href="assets/varman-logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css?v=brand2">
+  <link rel="stylesheet" href="gallery.css">
+  <script src="site.js" defer></script>
+  <script src="gallery.js" defer></script>
+  <script src="photo-reveal.js?v=scroll2" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icon-library" aria-hidden="true">
+    <symbol id="icon-brand" viewBox="0 0 48 48">
+      <rect width="48" height="48" rx="14" fill="#204238"/>
+      <path d="M19 23a6 6 0 1 1 12 0" fill="none" stroke="#f9ce80" stroke-width="2"/>
+      <path d="m13 28 7-9 6 6 5-4 5 7M13 34h7l4-3h6l4-3" fill="none" stroke="#fff8ec" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-call" viewBox="0 0 24 24">
+      <path d="M7.3 3.5H4.6a1.1 1.1 0 0 0-1.1 1.2A17.7 17.7 0 0 0 19.3 20.5a1.1 1.1 0 0 0 1.2-1.1v-2.7l-4.4-1.9-1.5 1.6a14 14 0 0 1-7-7l1.6-1.5-1.9-4.4Z"/>
+    </symbol>
+    <symbol id="icon-bus" viewBox="0 0 24 24">
+      <rect x="5" y="3" width="14" height="16" rx="3"/><path d="M5 11h14M12 3v8M7 19v2m10-2v2M8.5 15h.01m7 0h.01M3 8v3m18-3v3"/>
+    </symbol>
+    <symbol id="icon-hills" viewBox="0 0 24 24">
+      <path d="M2 19 9 8l4 6 3-4 6 9H2Zm5-8 2 2 2-2"/><circle cx="16.5" cy="5.5" r="2"/>
+    </symbol>
+    <symbol id="icon-group" viewBox="0 0 24 24">
+      <circle cx="9" cy="7" r="3"/><path d="M3 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2H3Zm13-16a3 3 0 0 1 0 6m2 4a4 4 0 0 1 3 4v2h-3"/>
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24">
+      <path d="M4 18H2V6h12v12H8m6-9h4l4 4v5h-3m-5 0h1m3-9v4h4"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+    </symbol>
+    <symbol id="icon-bed" viewBox="0 0 24 24">
+      <path d="M3 5v15m18-7v7M3 17h18m-12-4h12v-2a3 3 0 0 0-3-3H9v5Zm-6 0h6V9H3"/>
+    </symbol>
+    <symbol id="icon-meal" viewBox="0 0 24 24">
+      <path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v18m13-18c-3 0-5 2-5 6v4h5m0-10v18"/>
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7V5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14" stroke-width="2.5"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="icon-prev" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></symbol>
+    <symbol id="icon-next" viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M5 12h14m-7-7v14"/></symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12.03 2a9.9 9.9 0 0 0-8.56 14.9L2 22l5.25-1.38A9.96 9.96 0 1 0 12.03 2Zm0 18.2a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.3 8.3 0 1 1 6.99 3.86Zm4.56-6.19c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.17.25-.64.8-.79.96-.14.17-.29.19-.54.07-.25-.13-1.05-.38-2-1.22-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.1-.5l.38-.44c.12-.15.16-.25.25-.41.08-.17.04-.32-.02-.44-.06-.13-.56-1.34-.77-1.84-.2-.49-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.02 2.57.12.16 1.75 2.67 4.23 3.74.59.26 1.06.41 1.42.53.59.18 1.14.16 1.57.1.48-.08 1.46-.6 1.67-1.18.2-.58.2-1.08.14-1.18-.06-.11-.23-.17-.48-.3Z"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="assets/varman-logo.jpg" alt="Varman Creations Tours &amp; Travels logo"><span>Varman Creations Tours &amp; Travels</span></a>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="fleet.html">Fleet</a>
+        <a href="holidays.html">Holidays</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="heavy-vehicles.html">Heavy Vehicles</a>
+      </nav>
+      <a class="header-call" href="tel:+919345050849" aria-label="Call Varman Creations Tours &amp; Travels at 9345050849"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg><span>9345050849</span></a>
+      <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Menu">
+        <svg class="icon menu-open-icon" aria-hidden="true"><use href="#icon-menu"/></svg>
+        <svg class="icon menu-close-icon" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+  </header>
+
+<main id="main" class="gallery-page" tabindex="-1">
+  <section class="gallery-cover" aria-labelledby="gallery-cover-title">
+    <div class="container gallery-cover-inner">
+      <div>
+        <p class="eyebrow">Photos &amp; films</p>
+        <h1 id="gallery-cover-title">Inside the <em>journey.</em></h1>
+        <p>See the coaches, cabins, party buses and holiday experiences Varman Creations Tours &amp; Travels can arrange.</p>
+        <div class="actions"><a class="button button-gold" href="#photos">Browse photos</a><a class="button button-ghost" href="#films"><svg class="icon" aria-hidden="true"><use href="#icon-play"/></svg>Watch films</a></div>
+      </div>
+      <div class="gallery-stills">
+        <figure data-reveal="develop"><img src="assets/gallery-coach-1.webp" alt="Red-and-black coach exterior" decoding="async"></figure>
+        <figure data-reveal="develop"><img src="assets/gallery-party-1.webp" alt="Coach cabin with multicolour ceiling lights" decoding="async"></figure>
+        <figure data-reveal="develop"><img src="assets/gallery-jeep-2.webp" alt="Jeep on a misty hill trail" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+  <section class="section gallery-section" id="photos" aria-labelledby="gallery-title" data-gallery>
+      <div class="container">
+        <div class="section-heading gallery-heading">
+          <div>
+            <p class="eyebrow">Photo gallery</p>
+            <h2 id="gallery-title">Take a closer <em>look.</em></h2>
+            <p>Explore examples of coaches, party buses, holiday trips and heavy equipment we can arrange.</p>
+          </div>
+          <div class="gallery-toolbar">
+            <div class="gallery-filters" role="group" aria-label="Filter gallery photos">
+              <button type="button" data-gallery-filter="all" aria-controls="gallery-grid" aria-pressed="true">All</button>
+              <button type="button" data-gallery-filter="coaches" aria-controls="gallery-grid" aria-pressed="false">Coaches</button>
+              <button type="button" data-gallery-filter="party" aria-controls="gallery-grid" aria-pressed="false">Party buses</button>
+              <button type="button" data-gallery-filter="fleet" aria-controls="gallery-grid" aria-pressed="false">Cars &amp; vans</button>
+              <button type="button" data-gallery-filter="travel" aria-controls="gallery-grid" aria-pressed="false">Holidays</button>
+              <button type="button" data-gallery-filter="heavy" aria-controls="gallery-grid" aria-pressed="false">Heavy vehicles</button>
+            </div>
+            <button type="button" class="gallery-slideshow-button" data-gallery-slideshow aria-haspopup="dialog" aria-controls="gallery-dialog"><svg class="icon" aria-hidden="true"><use href="#icon-play"/></svg>Play slideshow</button>
+          </div>
+        </div>
+        <p class="sr-only" id="gallery-results" aria-live="polite" aria-atomic="true"></p>
+        <div class="gallery-grid" id="gallery-grid">
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-coach-1.webp"><img src="assets/gallery-coach-1.webp" alt="Red-and-black touring coach parked outdoors" loading="lazy" decoding="async"><span class="gallery-caption">Touring coach</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="party"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-party-1.webp"><img src="assets/gallery-party-1.webp" alt="Coach interior with colourful neon ceiling lights" loading="lazy" decoding="async"><span class="gallery-caption">DJ coach interior</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-coach-2.webp"><img src="assets/gallery-coach-2.webp" alt="Two decorated tourist coaches parked side by side" loading="lazy" decoding="async"><span class="gallery-caption">Group tour coaches</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="party"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-party-2.webp"><img src="assets/gallery-party-2.webp" alt="Colour-lit party bus parked at night" loading="lazy" decoding="async"><span class="gallery-caption">Party bus at night</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-coach-3.webp"><img src="assets/gallery-coach-3.webp" alt="Coach with peacock-themed paintwork" loading="lazy" decoding="async"><span class="gallery-caption">Coach side profile</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="party"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-party-3.webp"><img src="assets/gallery-party-3.webp" alt="Decorated event coach with illuminated wheels at night" loading="lazy" decoding="async"><span class="gallery-caption">Event coach</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-jeep-1.webp"><img src="assets/gallery-jeep-1.webp" alt="Jeeps on a rocky hill road" loading="lazy" decoding="async"><span class="gallery-caption">Hill trails</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-stay-1.webp"><img src="assets/gallery-stay-1.webp" alt="Lit deck and lodge at dusk" loading="lazy" decoding="async"><span class="gallery-caption">Resort stays</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/hero.webp"><img src="assets/hero.webp" alt="White tourist coach on a misty winding road" loading="lazy" decoding="async"><span class="gallery-caption">Hill-road coach</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="fleet"><a class="gallery-photo" data-reveal="develop" href="assets/maxicab.webp"><img src="assets/maxicab.webp" alt="Passenger cabin with rows of reclining seats" loading="lazy" decoding="async"><span class="gallery-caption">Maxi cab seating</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="party"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-party-4.webp"><img src="assets/gallery-party-4.webp" alt="Party bus interior with pink and purple ceiling lights" loading="lazy" decoding="async"><span class="gallery-caption">Party coach seating</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-jeep-2.webp"><img src="assets/gallery-jeep-2.webp" alt="Jeep on a narrow track through a misty tea field" loading="lazy" decoding="async"><span class="gallery-caption">Jeep excursions</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-stay-2.webp"><img src="assets/gallery-stay-2.webp" alt="Guest room with three wooden beds and warm lighting" loading="lazy" decoding="async"><span class="gallery-caption">Guest accommodation</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-food-1.webp"><img src="assets/gallery-food-1.webp" alt="Thali with rice and side dishes" loading="lazy" decoding="async"><span class="gallery-caption">Meal stops</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-food-2.webp"><img src="assets/gallery-food-2.webp" alt="Rice, curry and accompaniments served together" loading="lazy" decoding="async"><span class="gallery-caption">South Indian meals</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="heavy"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-heavy-1.webp"><img src="assets/gallery-heavy-1.webp" alt="Yellow JCB backhoe loader at a work site" loading="lazy" decoding="async"><span class="gallery-caption">JCB backhoe loader</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="heavy"><a class="gallery-photo" data-reveal="develop" href="assets/gallery-heavy-2.webp"><img src="assets/gallery-heavy-2.webp" alt="Orange high-sided cargo lorry" loading="lazy" decoding="async"><span class="gallery-caption">Cargo lorry</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="heavy"><a class="gallery-photo" data-reveal="develop" href="assets/tipper.webp"><img src="assets/tipper.webp" alt="Yellow tipper truck with raised-sided loading bed" loading="lazy" decoding="async"><span class="gallery-caption">Tipper truck</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="heavy"><a class="gallery-photo" data-reveal="develop" href="assets/excavator.webp"><img src="assets/excavator.webp" alt="Tracked orange Tata Hitachi excavator" loading="lazy" decoding="async"><span class="gallery-caption">Hitachi excavator</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="fleet"><a class="gallery-photo" data-reveal="develop" href="assets/car.webp"><img src="assets/car.webp" alt="White passenger car for small-group trips" loading="lazy" decoding="async"><span class="gallery-caption">Passenger car</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="fleet"><a class="gallery-photo" data-reveal="develop" href="assets/traveller.webp"><img src="assets/traveller.webp" alt="Grey Force Urbania passenger van" loading="lazy" decoding="async"><span class="gallery-caption">Force Urbania van</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/minibus.webp"><img src="assets/minibus.webp" alt="Side view of a tour minibus parked outdoors" loading="lazy" decoding="async"><span class="gallery-caption">Group minibus</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="coaches"><a class="gallery-photo" data-reveal="develop" href="assets/coach.webp"><img src="assets/coach.webp" alt="Front of a white luxury tourist coach" loading="lazy" decoding="async"><span class="gallery-caption">Luxury coach</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/jeep.webp"><img src="assets/jeep.webp" alt="Jeep crossing a shallow stream on a forest trail" loading="lazy" decoding="async"><span class="gallery-caption">Forest Jeep outings</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/hills.webp"><img src="assets/hills.webp" alt="Jeep overlooking misty hills from a grassy ridge" loading="lazy" decoding="async"><span class="gallery-caption">Hill-station excursions</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/hotel.webp"><img src="assets/hotel.webp" alt="Double room with a made-up bed" loading="lazy" decoding="async"><span class="gallery-caption">Hotel rooms</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/meal.webp"><img src="assets/meal.webp" alt="South Indian breakfast on a banana leaf" loading="lazy" decoding="async"><span class="gallery-caption">Breakfast stops</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+          <article class="gallery-tile" data-gallery-category="travel"><a class="gallery-photo" data-reveal="develop" href="assets/group.webp"><img src="assets/group.webp" alt="Tour group with mountains in the background" loading="lazy" decoding="async"><span class="gallery-caption">Group outings</span><span class="gallery-open-icon"><svg class="icon" aria-hidden="true"><use href="#icon-expand"/></svg></span></a></article>
+        </div>
+      </div>
+    </section>
+  <section class="section gallery-films" id="films" aria-labelledby="gallery-films-title">
+    <div class="container">
+      <div class="section-heading"><p class="eyebrow">Service films</p><h2 id="gallery-films-title">See more of <em>the trip.</em></h2><p>Three short films made from Varman Creations Tours &amp; Travels’ gallery photos.</p></div>
+      <div class="gallery-film-grid">
+        <figure>
+          <video class="service-video" controls playsinline preload="none" poster="assets/service-glimpse-poster.webp" width="1280" height="720" aria-label="Varman Creations Tours &amp; Travels 30-second service film" aria-describedby="gallery-film-overview">
+            <source src="assets/service-glimpse.mp4" type="video/mp4"><a href="assets/service-glimpse.mp4">Open the service film</a>
+          </video>
+          <figcaption><h3>Varman Creations Tours &amp; Travels in 30 seconds</h3><p id="gallery-film-overview">Passenger travel, holiday packages and worksite vehicles.</p></figcaption>
+        </figure>
+        <figure>
+          <video class="service-video" controls playsinline preload="none" poster="assets/coach-reel-poster.webp" width="1280" height="720" aria-label="Coach and party bus film" aria-describedby="gallery-film-coach">
+            <source src="assets/coach-reel.mp4" type="video/mp4"><a href="assets/coach-reel.mp4">Open the coach film</a>
+          </video>
+          <figcaption><h3>Coaches &amp; party buses</h3><p id="gallery-film-coach">Coach exteriors, passenger cabins and DJ bus interiors.</p></figcaption>
+        </figure>
+        <figure>
+          <video class="service-video" controls playsinline preload="none" poster="assets/travel-reel-poster.webp" width="1280" height="720" aria-label="Holiday travel film" aria-describedby="gallery-film-travel">
+            <source src="assets/travel-reel.mp4" type="video/mp4"><a href="assets/travel-reel.mp4">Open the holiday travel film</a>
+          </video>
+          <figcaption><h3>Holiday travel</h3><p id="gallery-film-travel">Hill outings, Jeeps, accommodation, meals and group travel.</p></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="gallery-dialog" id="gallery-dialog" aria-label="Gallery photo viewer">
+    <div class="gallery-dialog-header"><h3 id="gallery-dialog-title">Gallery photo</h3><button type="button" data-gallery-close aria-label="Close gallery photo"><svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg></button></div>
+    <img id="gallery-full-image" alt="">
+    <div class="gallery-dialog-nav">
+      <button type="button" data-gallery-prev aria-label="Previous photo"><svg class="icon" aria-hidden="true"><use href="#icon-prev"/></svg></button>
+      <button type="button" data-gallery-autoplay><svg class="icon gallery-play-icon" aria-hidden="true"><use href="#icon-play"/></svg><svg class="icon gallery-pause-icon" aria-hidden="true"><use href="#icon-pause"/></svg><span class="sr-only" data-gallery-autoplay-label>Play slideshow</span></button>
+      <button type="button" data-gallery-next aria-label="Next photo"><svg class="icon" aria-hidden="true"><use href="#icon-next"/></svg></button>
+      <span id="gallery-dialog-position"></span>
+    </div>
+  </dialog>
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-main">
+        <div class="section-heading">
+          <p class="eyebrow">Varman Creations Tours &amp; Travels</p>
+          <h2>Let&rsquo;s get <em>moving.</em></h2>
+          <p>Call or WhatsApp us with your trip or vehicle requirements.</p>
+        </div>
+        <div class="actions">
+          <a class="button button-gold" href="tel:+919345050849"><svg class="icon" aria-hidden="true"><use href="#icon-call"/></svg>9345050849</a>
+          <a class="button button-ghost" href="https://wa.me/919345050849" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="brand" href="index.html"><img class="brand-mark" src="assets/varman-logo.jpg" alt="Varman Creations Tours &amp; Travels logo"><span>Varman Creations Tours &amp; Travels</span></a>
+        <nav class="footer-pages" aria-label="Footer navigation"><a href="index.html">Home</a><a href="fleet.html">Fleet</a><a href="holidays.html">Holidays</a><a href="destinations.html">Destinations</a><a href="gallery.html">Gallery</a><a href="heavy-vehicles.html">Heavy Vehicles</a></nav>
+        <small>&copy; Varman Creations Tours &amp; Travels</small>
+        <nav class="footer-social" aria-label="Public pages"><a href="https://www.instagram.com/varman_creations?dmpr=MTh0ejRrbDB3MG5zbg==" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a href="https://youtube.com/@varmancreations?si=XXhwqIyi5KEBNMWP" target="_blank" rel="noopener noreferrer" aria-label="Visit YouTube"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="currentColor"/><path d="m10 9 5 3-5 3V9Z" fill="#e63232"/></svg></a><a href="https://wa.me/919345050849" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg></a></nav>
+      </div>
+    </div>
+  </footer>
+  <a class="social-float instagram-float" href="https://www.instagram.com/varman_creations?dmpr=MTh0ejRrbDB3MG5zbg==" target="_blank" rel="noopener noreferrer" aria-label="Visit Varman Creations on Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a><a class="social-float youtube-float" href="https://youtube.com/@varmancreations?si=XXhwqIyi5KEBNMWP" target="_blank" rel="noopener noreferrer" aria-label="Visit Varman Creations on YouTube"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="4" fill="currentColor"/><path d="m10 9 5 3-5 3V9Z" fill="#e63232"/></svg></a><a class="whatsapp-float" href="https://wa.me/919345050849" target="_blank" rel="noopener noreferrer" aria-label="Chat with Varman Creations Tours &amp; Travels on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg></a>
+</body>
+</html>

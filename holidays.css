@@ -1,0 +1,228 @@
+.holidays-page {
+  --trip-olive: #36513d;
+  --trip-mist: #edf0e6;
+  --trip-groups: #142923;
+}
+
+.holidays-page figure { margin: 0; }
+.holidays-page img { display: block; height: 100%; width: 100%; object-fit: cover; }
+.holidays-page p:not(.eyebrow) { line-height: 1.65; }
+.holidays-page :is(h1, h2) {
+  font-weight: 760;
+  letter-spacing: -.065em;
+  line-height: .99;
+  margin: 0;
+}
+.holidays-page :is(h1, h2) em {
+  color: var(--trip-olive);
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -.045em;
+}
+.holidays-page h2 { font-size: clamp(2.5rem, 4.55vw, 4.45rem); text-wrap: balance; }
+.holidays-page :is(.trip-cover-copy, .trip-section-intro, .trip-package-copy, .trip-group-intro) .eyebrow { margin: 0 0 17px; }
+.holidays-page .trip-text-link {
+  align-items: center;
+  color: var(--trip-olive);
+  display: inline-flex;
+  font-weight: 740;
+  min-height: 44px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.holidays-page .trip-text-link:hover { color: var(--forest); text-decoration-thickness: 2px; }
+
+.holidays-page .trip-cover {
+  background: linear-gradient(112deg, #eef0e5 0%, var(--cream) 70%);
+  padding: clamp(42px, 6vw, 86px) 0;
+}
+.holidays-page .trip-cover-layout {
+  align-items: center;
+  display: grid;
+  gap: clamp(27px, 5.2vw, 77px);
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr);
+}
+.holidays-page .trip-cover h1 { font-size: clamp(3.3rem, 5.75vw, 5.6rem); }
+.holidays-page .trip-cover-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  font-size: clamp(1rem, 1.45vw, 1.2rem);
+  margin: 23px 0 26px;
+  max-width: 36ch;
+}
+.holidays-page .trip-cover-copy .actions { align-items: center; gap: 13px 22px; }
+.holidays-page .trip-cover-photo {
+  aspect-ratio: 1.27;
+  background: #778e80;
+  border-radius: 14px 105px 14px 14px;
+  overflow: hidden;
+  position: relative;
+}
+.holidays-page .trip-cover-photo img { object-position: 50% 58%; }
+.holidays-page .trip-cover-photo::after {
+  background: linear-gradient(0deg, #0e221cc2, transparent);
+  content: '';
+  inset: auto 0 0;
+  min-height: 32%;
+  position: absolute;
+}
+.holidays-page .trip-cover-photo figcaption {
+  align-items: center;
+  bottom: 19px;
+  color: #fff;
+  display: flex;
+  font-size: .88rem;
+  font-weight: 650;
+  gap: 8px;
+  left: 21px;
+  position: absolute;
+  z-index: 1;
+}
+
+.holidays-page .trip-routes { background: var(--trip-mist); }
+.holidays-page .trip-section-intro { margin-bottom: clamp(26px, 4vw, 42px); }
+.holidays-page .trip-section-intro > p:not(.eyebrow) { color: var(--muted); margin: 14px 0 0; max-width: 62ch; }
+.holidays-page .trip-route-layout { display: grid; gap: 16px; }
+.holidays-page .trip-route-switch { display: none; }
+.has-js .holidays-page .trip-route-layout { grid-template-columns: minmax(160px, .22fr) minmax(0, 1fr); }
+.has-js .holidays-page .trip-route-switch { align-content: start; display: grid; gap: 7px; }
+.holidays-page .trip-route-switch button {
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid #b9c8b8;
+  border-radius: 8px;
+  color: var(--forest);
+  cursor: pointer;
+  display: flex;
+  font-weight: 690;
+  gap: 9px;
+  min-height: 51px;
+  padding: 8px 12px;
+  text-align: left;
+  transition: background-color .23s ease, color .23s ease, border-color .23s ease;
+}
+.holidays-page .trip-route-switch button .icon { flex: 0 0 auto; }
+.holidays-page .trip-route-switch button:hover { border-color: var(--pine); }
+.holidays-page .trip-route-switch button[aria-pressed='true'] {
+  background-color: var(--pine);
+  border-color: var(--pine);
+  color: #fff;
+}
+.holidays-page .trip-route-panels { display: grid; gap: 14px; min-width: 0; }
+.holidays-page .trip-route-panel {
+  background: var(--paper);
+  border: 1px solid #d7dfd1;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-width: 0;
+  overflow: hidden;
+}
+.holidays-page .trip-route-panel[hidden] { display: none; }
+.holidays-page .trip-route-photo { aspect-ratio: 1.56; background: #778e80; overflow: hidden; }
+.holidays-page .trip-route-photo img { object-position: center 59%; }
+.holidays-page .trip-route-photo-groups img { object-position: center 68%; }
+.holidays-page .trip-route-photo-vehicle img { object-position: center 60%; }
+.holidays-page .trip-route-copy {
+  align-self: center;
+  padding: clamp(19px, 3.3vw, 44px);
+}
+.holidays-page .trip-route-copy h3 { font-size: clamp(1.4rem, 2.1vw, 2rem); letter-spacing: -.04em; line-height: 1.1; margin: 0 0 11px; }
+.holidays-page .trip-route-copy > p { color: var(--muted); margin: 0; }
+.holidays-page .trip-places { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 17px 0 0; padding: 0; }
+.holidays-page .trip-places li {
+  background: var(--trip-mist);
+  border-radius: 24px;
+  color: var(--trip-olive);
+  font-size: .83rem;
+  font-weight: 680;
+  padding: 5px 10px;
+}
+.holidays-page .trip-beyond { border-top: 1px solid #c9d4c6; color: var(--muted); margin: 24px 0 0; padding: 15px 0 0; }
+.holidays-page .trip-beyond strong { color: var(--forest); margin-inline-end: 4px; }
+
+.holidays-page .trip-package { background: var(--cream); }
+.holidays-page .trip-package-layout {
+  align-items: center;
+  display: grid;
+  gap: clamp(28px, 6.5vw, 94px);
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+}
+.holidays-page .trip-package-photos { align-items: end; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.holidays-page .trip-stay-photo {
+  aspect-ratio: 1.04;
+  background: #778e80;
+  border-radius: 13px;
+  grid-area: 1 / 1 / 2 / 11;
+  margin: 0 0 25px;
+  overflow: hidden;
+}
+.holidays-page .trip-meal-photo {
+  aspect-ratio: 1;
+  background: #778e80;
+  border: 6px solid var(--cream);
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #162b1e20;
+  grid-area: 1 / 8 / 2 / 13;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+.holidays-page .trip-package-copy > p:not(.eyebrow) { color: var(--muted); margin: 15px 0 0; }
+.holidays-page .trip-package-list { list-style: none; margin: 21px 0 10px; padding: 0; }
+.holidays-page .trip-package-list li { border-block-start: 1px solid var(--line); display: flex; gap: 13px; padding: 12px 0; }
+.holidays-page .trip-package-list .icon { color: var(--trip-olive); flex: 0 0 auto; margin-top: 2px; }
+.holidays-page .trip-package-list strong { display: block; font-size: 1.025rem; }
+.holidays-page .trip-package-list p { color: var(--muted); font-size: .92rem; margin: 3px 0 0; }
+
+.holidays-page .trip-groups { background: var(--trip-groups); color: var(--paper); }
+.holidays-page .trip-groups h2 em, .holidays-page .trip-groups .eyebrow { color: var(--gold); }
+.holidays-page .trip-group-intro {
+  align-items: end;
+  display: grid;
+  gap: 16px clamp(28px, 5vw, 75px);
+  grid-template-columns: 1.2fr .8fr;
+  margin-bottom: clamp(22px, 3.6vw, 38px);
+}
+.holidays-page .trip-group-intro > p { color: #e1e9dd; margin: 0; max-width: 44ch; }
+.holidays-page .trip-group-photo { aspect-ratio: 2.65; background: #486156; border-radius: 13px; overflow: hidden; }
+.holidays-page .trip-group-photo img { object-position: 50% 65%; }
+.holidays-page .trip-group-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; margin: 19px 0 24px; padding: 0; }
+.holidays-page .trip-group-list li { border-block-end: 1px solid #dce9db4a; display: grid; gap: 4px; line-height: 1.35; padding: 9px 10px 15px 0; }
+.holidays-page .trip-group-list strong { font-size: 1rem; }
+.holidays-page .trip-group-list span { color: #dce6dd; font-size: .88rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .has-js .holidays-page .trip-route-panel:not([hidden]) .trip-route-copy { animation: trip-route-copy-enter .38s ease-out; }
+
+  @keyframes trip-route-copy-enter {
+    from { opacity: .55; transform: translateX(-8px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+}
+
+@media (max-width: 960px) {
+  .has-js .holidays-page .trip-route-layout { grid-template-columns: minmax(0, 1fr); }
+  .has-js .holidays-page .trip-route-switch { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .holidays-page .trip-cover-layout, .holidays-page .trip-package-layout, .holidays-page .trip-group-intro { grid-template-columns: minmax(0, 1fr); }
+  .holidays-page .trip-cover-photo { aspect-ratio: 1.5; border-top-right-radius: 60px; }
+  .holidays-page .trip-package-photos { grid-row: 2; }
+  .holidays-page .trip-stay-photo { aspect-ratio: 1.38; }
+  .holidays-page .trip-group-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 590px) {
+  .holidays-page .trip-cover h1 { font-size: clamp(2.85rem, 12vw, 4.2rem); }
+  .has-js .holidays-page .trip-route-switch { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .holidays-page .trip-route-panel { grid-template-columns: minmax(0, 1fr); }
+  .holidays-page .trip-route-photo { aspect-ratio: 1.79; }
+  .holidays-page .trip-group-photo { aspect-ratio: 1.65; }
+  .holidays-page .trip-group-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 370px) {
+  .holidays-page .trip-route-switch button { font-size: .875rem; gap: 6px; padding-inline: 8px; }
+}
